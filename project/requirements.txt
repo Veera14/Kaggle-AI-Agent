@@ -1,0 +1,2 @@
+# Basic dependencies for HealthyLiving Advisor.
+# The core implementation uses only the Python standard library.
