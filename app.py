@@ -5,6 +5,8 @@ from typing import List, Dict, Any, Tuple
 
 import gradio as gr
 from loguru import logger
+from project.main_agent import run_agent
+
 
 # Import the unified multi-agent entrypoint.
 # Your repository must provide: project/main_agent.py with a run_agent(user_input: str)
